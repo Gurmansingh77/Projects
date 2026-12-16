@@ -13,7 +13,11 @@ const Cart = ({ setisCartOpen, cartitems, setCartitems, total }) => {
   console.log(cartitems);
 
   return (
+<<<<<<< HEAD
     <div className="fixed right-0 top-0 h-screen  bg-[#0A0A0A] border-l border-gray-800 text-white flex flex-col  z-1 max-w-[600px] ">
+=======
+    <div className="fixed right-0 top-0 h-screen  bg-[#0A0A0A] border-l border-gray-800 text-white flex flex-col min-w-[350px]">
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
       {/* Header */}
       <div className="flex items-center justify-between p-6 border-b border-gray-800">
         <div className="flex items-center gap-3">
@@ -33,7 +37,11 @@ const Cart = ({ setisCartOpen, cartitems, setCartitems, total }) => {
       </div>
 
       {/* Cart Items */}
+<<<<<<< HEAD
       <div className="flex-1 p-5 overflow-y-auto gap-4">
+=======
+      <div className="flex-1 p-5 overflow-y-auto">
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
         {cartitems.map((item, index) => {
           return (
             <div
@@ -52,7 +60,11 @@ const Cart = ({ setisCartOpen, cartitems, setCartitems, total }) => {
 
                 {/* Product Details */}
                 <div className="flex-1">
+<<<<<<< HEAD
                   <h3 className="font-semibold text-white leading-6 line-clamp-1">
+=======
+                  <h3 className="font-semibold text-white leading-6">
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
                     {item.title}
                   </h3>
 

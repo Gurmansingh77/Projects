@@ -12,9 +12,15 @@ const Register = ({ setIsReggisterd }) => {
 
   const onSubmit = (data) => {
     console.log(data);
+<<<<<<< HEAD
     localStorage.setItem("RegisterUserData", JSON.stringify(data));
     reset();
     setIsReggisterd(true);
+=======
+    localStorage.setItem('RegisterUserData' , JSON.stringify(data))
+    reset()
+    setIsReggisterd(true)
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
   };
 
   return (
@@ -182,6 +188,7 @@ const Register = ({ setIsReggisterd }) => {
               </button>
             </div>
 
+<<<<<<< HEAD
             <p className="text-center text-gray-400 mt-8">
               Already have an account?{" "}
               <span
@@ -190,6 +197,14 @@ const Register = ({ setIsReggisterd }) => {
                 Sign in
               </span>
             </p>
+=======
+            {/* <p className="text-center text-gray-400 mt-8">
+              Already have an account?{" "}
+              <span className="text-lime-400 font-semibold cursor-pointer">
+                Sign in
+              </span>
+            </p> */}
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
           </div>
         </div>
       </div>

@@ -2,7 +2,11 @@ import React, { useEffect } from "react";
 import { Zap, Mail, Lock, Eye, ArrowRight } from "lucide-react";
 import { useForm } from "react-hook-form";
 
+<<<<<<< HEAD
 const Login = ({ setIsloggedIn , setIsReggisterd }) => {
+=======
+const Login = ({ setIsloggedIn }) => {
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
   const {
     handleSubmit,
     register,
@@ -17,14 +21,21 @@ const Login = ({ setIsloggedIn , setIsReggisterd }) => {
     let RegisteredUserData = JSON.parse(localStorage.getItem("RegisterUserData"));
     if (
       RegisteredUserData.email === data.email &&
+<<<<<<< HEAD
       RegisteredUserData.ConfirmPassword === data.password 
+=======
+      RegisteredUserData.ConfirmPassword === data.password
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
     ) {
       console.log("login done");
       localStorage.setItem('loginData' , JSON.stringify(data))
       setIsloggedIn(true)
     }else{
         alert('Login Failed')
+<<<<<<< HEAD
         console.log("failed")
+=======
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
         return
     }
 
@@ -141,6 +152,7 @@ useEffect(() => {
             </button>
           </form>
 
+<<<<<<< HEAD
           <p className="text-center text-gray-500 mt-8">
             Don't have an account?{" "}
             <span
@@ -149,6 +161,16 @@ useEffect(() => {
               Create one
             </span>
           </p>
+=======
+          {/* <p className="text-center text-gray-500 mt-8">
+            Don't have an account?{" "}
+            <span
+            onClick={() => setIsloggedIn(false)}
+             className="text-lime-400 font-semibold cursor-pointer hover:text-lime-300">
+              Create one
+            </span>
+          </p> */}
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
         </div>
       </div>
     </div>

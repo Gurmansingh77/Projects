@@ -58,7 +58,11 @@ const App = () => {
   }
 
   if (!isloggedIn) {
+<<<<<<< HEAD
     return <Login setIsloggedIn={setIsloggedIn} setIsReggisterd={setIsReggisterd} />;
+=======
+    return <Login setIsloggedIn={setIsloggedIn} />;
+>>>>>>> 86e5382df53c338d6674362b67e7215039fd1801
   }
 
   return (
