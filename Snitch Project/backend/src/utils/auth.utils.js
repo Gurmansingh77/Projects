@@ -8,10 +8,23 @@ export function createAccessToken({ userId , role }){
 
     return accessToken
 }
+
+
 export function createRefreshToken({ userId , role }){
     const  refreshToken = jwt.sign({
         userId,role
     },config.REFRESH_TOKEN_SECRET , {expiresIn:"7Days"})
 
     return refreshToken
+}
+
+
+export function verifyRefreshToken(refreshToken){
+    const decoded =  jwt.verify(refreshToken , config.REFRESH_TOKEN_SECRET)
+
+    return decoded
+}
+
+export function verifyAccessToken(accessToken){
+    return jwt.verify(accessToken , config.ACCESS_TOKEN_SECRET)
 }
