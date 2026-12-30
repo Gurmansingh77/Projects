@@ -18,6 +18,39 @@ const productSchema = new mongoose.Schema({
     }] , 
     validate:{
         validator:images => images.length <= 5,
-        message:"A product can have at most 5 images"
+        message:"A product can have atmost 5 images"
+    },
+    price:{
+        amount:{
+            type:Number,
+            required:true
+        },
+        currency:{
+            type:String,
+            required:true,
+            enmun:["INR" , "USD"],
+            default:"INR"
+        }
+    },
+    size:[
+        {
+            size:{
+                type:String,
+                enum:["XS" , "S" , "M" , "L" , "XL" , "XXL"],
+            },
+            stock:{
+                type:Number,
+                min:0,
+                default:0
+            }
+        }
+    ],
+    seller:{
+        type:mongoose.Types.ObjectId,
+        ref:"snitchusers",
+        required:true
     }
 })
+
+const productModel = mongoose.model("snitchProducts" , productSchema)
+export default productModel
