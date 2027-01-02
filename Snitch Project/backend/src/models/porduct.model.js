@@ -16,10 +16,7 @@ const productSchema = new mongoose.Schema({
     images:[ {
         type:String
     }] , 
-    validate:{
-        validator:images => images.length <= 5,
-        message:"A product can have atmost 5 images"
-    },
+    
     price:{
         amount:{
             type:Number,
